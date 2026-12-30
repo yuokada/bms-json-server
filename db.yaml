@@ -3,7 +3,7 @@ teams:
   - id: 1
     name: レジャーズ
     url_path: leisures
-    regulation_at_bats: '0.5'
+    regulation_at_bats: '1.5'
   - id: 7
     name: 横濱鳥
     url_path: yokohamabird
