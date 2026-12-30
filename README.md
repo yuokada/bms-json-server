@@ -26,11 +26,10 @@ $ docker run -t  -v `pwd`:/data -p 8080:8080 json-server
 GET /db 304 19.945 ms - -
 ```
 
-## How to kill a json-server container
+## How to stop a json-server container
 
-```shell
-$ docker kill $(docker ps --latest -q)
-```
+Press `Ctrl+C` in the terminal running `docker run` or `docker compose up --build`.
+If you built the `json-server` image before the shutdown fix, rebuild it with `docker build -t json-server .` before starting a new container.
 
 ## Limits
 
